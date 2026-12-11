@@ -35,6 +35,11 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
+        logger('requete', [
+        'url' => $request->path(),
+        'connecte' => $request->user() !== null,
+        'session' => $request->session()->getId(),
+    ]);
         return [
             ...parent::share($request),
             'name' => config('app.name'),

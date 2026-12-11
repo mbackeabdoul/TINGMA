@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
             $table->string('nom_complet');
             $table->string('telephone')->unique();
-            $table->enum('role', ['client', 'distributeur'])->default('client');
+            $table->enum('role', ['client','distributeur', 'admin'])->default('client');
             $table->string('password');
             $table->string('nom_point_de_vente')->nullable();
             $table->string('quartier')->nullable();

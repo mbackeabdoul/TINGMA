@@ -18,7 +18,6 @@ return new class extends Migration
             $table->unsignedBigInteger('montant');
             $table->foreignId('compte_source_id')->constrained('comptes');
             $table->foreignId('compte_destination_id')->constrained('comptes');
-           
             $table->timestamp('created_at')->useCurrent();
         });
     }

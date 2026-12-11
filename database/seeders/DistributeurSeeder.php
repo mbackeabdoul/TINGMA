@@ -15,8 +15,8 @@ class DistributeurSeeder extends Seeder
     public function run(): void
     {
     $KhoudossId = DB::table('users')->insertGetId([
-    'nom_complet' => 'Abdoul Khoudoss Mbacke',
-    'telephone' => '+221770000001',
+    'nom_complet' => 'Khoudoss Mbacke',
+    'telephone' => '+221766313140',
     'role' => 'distributeur',
     'password' => Hash::make('1234'),
     'nom_point_de_vente' => 'Madina Shoop',
